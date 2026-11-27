@@ -5,10 +5,10 @@
 /* ✏️ RETO 3: cambia estos colores y tu página cambia completa.
    Prueba otros en: https://htmlcolorcodes.com/es/ */
 :root {
-  --color-1: #6a11cb;      /* morado */
-  --color-2: #2575fc;      /* azul */
-  --color-3: #ff6a88;      /* rosado */
-  --velocidad-fondo: 12s;  /* ✏️ RETO 3: más pequeño = fondo más rápido */
+  --color-1: #0072ff;      /* morado */
+  --color-2: #00c6ff;      /* azul */
+  --color-3: #00f2fe;      /* rosado */
+  --velocidad-fondo: 7s;  /* ✏️ RETO 3: más pequeño = fondo más rápido */
 }
 
 body {
