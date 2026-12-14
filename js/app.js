@@ -4,9 +4,9 @@
 
 // ✏️ RETO 4: escribe tus propias frases (entre comillas y separadas por comas)
 const FRASES = [
-  "Me gusta crear cosas nuevas 💡",
-  "Estoy aprendiendo a programar 💻",
-  "Algún día crearé una app famosa 🚀",
+  "Me gusta leer 📖 y jugar videojuegos 🎮",
+  "Estoy estudiando Desarrollo de Software para aprender cosas nuevas 💻",
+  "Algún día crearé una app famosa 🚀 y trabajare desde cualquier parte del mundo 🌎",
 ];
 
 // ---------- 1. Texto que se escribe solo ----------
