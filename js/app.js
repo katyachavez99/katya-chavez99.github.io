@@ -60,7 +60,7 @@ const COLORES_CONFETI = ["#ff512f", "#f09819", "#ffffff"];
 
 document.getElementById("btn-sorpresa").addEventListener("click", () => {
   if (typeof confetti !== "function") return; // por si la librería no cargó
-  confetti({ particleCount: 150, spread: 90, origin: { y: 0.6 }, colors: COLORES_CONFETI });
+  confetti({ particleCount: 400, spread: 40, origin: { y: 0.6 }, colors: COLORES_CONFETI });
 });
 
 // ---------- 4. Elementos que aparecen al hacer scroll ----------
