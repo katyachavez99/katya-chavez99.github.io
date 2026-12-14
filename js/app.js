@@ -56,7 +56,7 @@ try {
 
 // ---------- 3. Botón "Sorpréndeme" con confeti ----------
 // ✏️ RETO 4: cambia los colores del confeti
-const COLORES_CONFETI = ["#6a11cb", "#2575fc", "#ff6a88", "#ffd166"];
+const COLORES_CONFETI = ["#ff512f", "#f09819", "#ffffff"];
 
 document.getElementById("btn-sorpresa").addEventListener("click", () => {
   if (typeof confetti !== "function") return; // por si la librería no cargó
